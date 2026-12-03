@@ -66,4 +66,37 @@ export const templates: Template[] = [
       ],
     },
   },
+  {
+    slug: "cx-ai-events",
+    kind: "reference",
+    title: "CX + AI Show & Tell",
+    description:
+      "A landing page for a monthly CX and AI event series where presenters prototype customer experience ideas live with Claude Code.",
+    image: "/templates/cx-ai-events.jpg",
+    stack: ["Vite", "React", "CapTech brand assets"],
+    inside: [
+      { title: "Event hero", description: "Headline, primary action and a when, how long, where strip with brand icons." },
+      { title: "Session list", description: "Track filter in the URL, saved seats that persist, calendar file download." },
+      { title: "Prompt to prototype", description: "Animated Claude Code replay for three sample CX ideas." },
+      { title: "Pitch an idea", description: "Validated form with a personal list you can withdraw from, plus undo." },
+    ],
+    repo: "https://github.com/captechconsulting/Proto-Lab-Design-System/tree/shadcn-foundation/templates/cx-ai-events",
+    run: "cd templates/cx-ai-events\nnpm install\nnpm run dev",
+    note: "Runs at localhost:5173. Session details are placeholders in src/sessionsData.js; the pitch form saves to the browser only.",
+    source: {
+      label: "Built in this repo",
+      href: "https://github.com/captechconsulting/Proto-Lab-Design-System/tree/shadcn-foundation/templates/cx-ai-events",
+      ref: "2026-12-03",
+    },
+    intake: {
+      contributors: "Steve Sutanto, built with Claude Code",
+      clientBrand: null,
+      harvest: [
+        { label: "Session list with track filter and saved state" },
+        { label: "Animated terminal replay for AI demos" },
+        { label: "Form with inline validation and withdrawable submissions" },
+        { label: "Undo toast" },
+      ],
+    },
+  },
 ]

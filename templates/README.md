@@ -9,6 +9,7 @@ Whole prototypes from CapTech work, in two kinds:
 | Template | Kind | What it is | Source |
 |---|---|---|---|
 | [`huntington-capital-markets`](huntington-capital-markets/) | Reference | Capital Markets AI demo: sponsor briefing, bolt-on scout, opportunity scanner and leadership view. Flask app with Claude via Bedrock. | `njewell2/huntington-capital-markets-demo`, branch `Pauls_POC` |
+| [`cx-ai-events`](cx-ai-events/) | Reference | CX + AI Show & Tell landing page: session list with saved seats, Claude Code prompt replay, idea pitch form. Vite and React, CapTech brand assets. | Built here |
 
 ## Adding a template
 
